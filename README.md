@@ -37,7 +37,30 @@ To add our C# Script file to our selected object, click on the C# Script file an
 Stop
 
 ## Program:
+##### Developed by:Aishwarya S
+##### Register no:212222100003
+```
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
 
+public class jm : MonoBehaviour
+{
+    // Start is called before the first frame update
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        transform.RotateAround(Vector3.right, Vector3.up, 70 * Time.deltaTime);
+    }
+}
+```
 ## Output:
+![Screenshot 2024-03-06 141145](https://github.com/Yogabharathi3/Rotating-the-Gaming-Object/assets/118899387/b26cc97d-227d-46c0-a1ee-49217be93629)
 
 ## Result:
+Thus a 3D application for rotating the gaming objects in unity is developed successfully.
